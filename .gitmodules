@@ -1,0 +1,3 @@
+[submodule "pfsense-snort-lab"]
+	path = pfsense-snort-lab
+	url = https://github.com/Loksharan-soc/pfsense-snort-lab.git
